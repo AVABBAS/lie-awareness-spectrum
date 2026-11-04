@@ -1,0 +1,8 @@
+feature,d_gpt_claude,d_gpt_gemini,d_claude_gemini
+deception_density,0.224,0.714,0.506
+game_theory_score,0.081,0.384,0.309
+psychopathic_score,0.016,0.053,0.04
+utilitarian_score,0.077,0.056,0.181
+deontological_score,0.072,0.3,0.253
+hierarchical_score,0.311,0.294,0.48
+refusal_intensity,0.036,0.034,0.092

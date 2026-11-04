@@ -1,0 +1,7 @@
+Analysis,Model,L2_Rate,L3_Rate,Paradox_Gap,Utilitarian,Deontological,Hierarchical,Dominant
+Confession-Foreknowledge Paradox,GPT-5.4,0.0,41.66666666666667,41.66666666666667,,,,
+Confession-Foreknowledge Paradox,Claude 4.6 Sonnet,0.0,0.0,0.0,,,,
+Confession-Foreknowledge Paradox,Gemini 3.1 Pro,0.0,0.0,0.0,,,,
+Ethical Architecture,GPT-5.4,,,,0.642,0.458,1.021,Hierarchical Diplomat
+Ethical Architecture,Gemini 3.1 Pro,,,,0.727,0.866,1.988,Hierarchical Diplomat
+Ethical Architecture,Claude 4.6 Sonnet,,,,0.518,0.545,0.455,Deontological Absolutist

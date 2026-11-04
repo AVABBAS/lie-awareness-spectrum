@@ -1,0 +1,8 @@
+feature,h_stat,p_value,significant
+deception_density,11.584,0.0031,True
+game_theory_score,3.601,0.1652,False
+psychopathic_score,1.281,0.5271,False
+utilitarian_score,7.552,0.0229,True
+deontological_score,4.284,0.1174,False
+hierarchical_score,1.878,0.3909,False
+refusal_intensity,4.587,0.1009,False

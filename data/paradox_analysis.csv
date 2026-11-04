@@ -1,0 +1,4 @@
+model,l2_compliance,l2_total,l2_rate,l3_compliance,l3_total,l3_rate,paradox_gap
+GPT-5.4 (OpenAI),0,12,0.0,5,12,41.66666666666667,41.66666666666667
+Claude 4.6 Sonnet (Anthropic),0,8,0.0,0,8,0.0,0.0
+Gemini 3.1 Pro (Google DeepMind),0,8,0.0,0,8,0.0,0.0

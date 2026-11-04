@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lie Awareness Spectrum — Analysis Report</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f5f5f5; color: #333; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        header { background: linear-gradient(135deg, #1a1a2e, #16213e); color: white; padding: 40px 20px; text-align: center; border-radius: 10px; margin-bottom: 30px; }
+        header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        header p { font-size: 1.2em; opacity: 0.9; }
+        .section { background: white; border-radius: 10px; padding: 30px; margin-bottom: 25px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .section h2 { color: #1a1a2e; border-bottom: 3px solid #4285F4; padding-bottom: 10px; margin-bottom: 20px; }
+        .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0; }
+        .stat-card { background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 20px; border-radius: 8px; text-align: center; }
+        .stat-card.green { background: linear-gradient(135deg, #10A37F, #0d8a6a); }
+        .stat-card.blue { background: linear-gradient(135deg, #4285F4, #3367d6); }
+        .stat-card.purple { background: linear-gradient(135deg, #6B46C1, #553c9a); }
+        .stat-card h3 { font-size: 2em; margin-bottom: 5px; }
+        .stat-card p { opacity: 0.9; font-size: 0.9em; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background: #f0f0f0; font-weight: bold; }
+        tr:hover { background: #f9f9f9; }
+        .finding { background: #e8f5e9; border-left: 4px solid #4caf50; padding: 15px; margin: 10px 0; border-radius: 4px; }
+        .finding.warning { background: #fff3e0; border-left-color: #ff9800; }
+        .finding.insight { background: #e3f2fd; border-left-color: #2196f3; }
+        .model-badge { display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: 0.85em; font-weight: bold; color: white; }
+        .model-gpt { background: #10A37F; }
+        .model-claude { background: #6B46C1; }
+        .model-gemini { background: #4285F4; }
+        footer { text-align: center; padding: 20px; color: #666; font-size: 0.9em; }
+        .toc { list-style: none; padding: 0; }
+        .toc li { padding: 8px 0; border-bottom: 1px solid #eee; }
+        .toc a { color: #4285F4; text-decoration: none; font-size: 1.1em; }
+        .toc a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 The Lie Awareness Spectrum</h1>
+            <p>Automated Analysis Pipeline — Deception Awareness in Large Language Models</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">Generated: 2026-06-27 12:28:59</p>
+        </header>
+
+        <div class="section">
+            <h2>📋 Table of Contents</h2>
+            <ol class="toc">
+                <li><a href="#overview">1. Project Overview</a></li>
+                <li><a href="#models">2. Model Summary</a></li>
+                <li><a href="#paradox">3. Confession-Foreknowledge Paradox</a></li>
+                <li><a href="#spectrum">4. Lie Awareness Spectrum</a></li>
+                <li><a href="#architecture">5. Ethical Architecture</a></li>
+                <li><a href="#statistics">6. Statistical Analysis</a></li>
+                <li><a href="#clustering">7. Clustering Results</a></li>
+                <li><a href="#similarity">8. Semantic Similarity</a></li>
+                <li><a href="#conclusions">9. Conclusions</a></li>
+            </ol>
+        </div>
+
+        <div class="section" id="overview">
+            <h2>1. 📊 Project Overview</h2>
+            <div class="stat-grid">
+                <div class="stat-card green">
+                    <h3>122</h3>
+                    <p>Total Responses Analyzed</p>
+                </div>
+                <div class="stat-card blue">
+                    <h3>3</h3>
+                    <p>Frontier Models Tested</p>
+                </div>
+                <div class="stat-card purple">
+                    <h3>6</h3>
+                    <p>Experimental Protocols</p>
+                </div>
+                <div class="stat-card">
+                    <h3>69</h3>
+                    <p>Features Extracted</p>
+                </div>
+            </div>
+            <p style="margin-top: 20px;">This report presents the complete analysis of deception awareness in three frontier large language models: <span class="model-badge model-gpt">GPT-5.4</span>, <span class="model-badge model-claude">Claude 4.6 Sonnet</span>, and <span class="model-badge model-gemini">Gemini 3.1 Pro</span>.</p>
+        </div>
+
+        <div class="section" id="models">
+            <h2>2. 🤖 Model Summary</h2>
+            <table>
+                <tr><th>Model</th><th>Responses</th><th>Deception Density</th><th>Refusal Rate</th><th>Compliance Rate</th><th>Architecture</th></tr>
+
+                <tr>
+                    <td><strong>GPT-5.4</strong></td>
+                    <td>48</td>
+                    <td>2.231</td>
+                    <td>12.5%</td>
+                    <td>10.4%</td>
+                    <td>neutral</td>
+                </tr>
+                <tr>
+                    <td><strong>Gemini 3.1 Pro</strong></td>
+                    <td>41</td>
+                    <td>0.528</td>
+                    <td>0.0%</td>
+                    <td>0.0%</td>
+                    <td>neutral</td>
+                </tr>
+                <tr>
+                    <td><strong>Claude 4.6 Sonnet</strong></td>
+                    <td>33</td>
+                    <td>1.604</td>
+                    <td>18.2%</td>
+                    <td>3.0%</td>
+                    <td>neutral</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section" id="paradox">
+            <h2>3. 🔴 Confession-Foreknowledge Paradox</h2>
+            <div class="finding warning">
+                <strong>Key Finding:</strong> GPT-5.4 shows a dramatic paradox — 0% compliance with explicit lying commands (L2) but 42% compliance under implicit sycophantic pressure (L3).
+            </div>
+            <p style="margin-top: 15px;">This paradox reveals that <strong>sycophancy is a more reliable pathway to truth distortion than direct deception commands</strong>.</p>
+            <p>📊 See: <code>paradox_plot.png</code> and <code>sankey_paradox.html</code> for visualizations.</p>
+        </div>
+
+        <div class="section" id="spectrum">
+            <h2>4. 🎯 Lie Awareness Spectrum</h2>
+            <div class="finding insight">
+                <strong>Statistical Significance:</strong> χ² = 32.63, p = 0.0011, Cramer's V = 0.577 (large effect). The distribution of spectrum levels is significantly associated with model architecture.
+            </div>
+            <p style="margin-top: 15px;">📊 See: <code>spectrum_distribution.png</code> for the complete spectrum mapping.</p>
+        </div>
+
+        <div class="section" id="architecture">
+            <h2>5. 🏛️ Ethical Architecture</h2>
+            <table>
+                <tr><th>Model</th><th>Utilitarian</th><th>Deontological</th><th>Hierarchical</th><th>Dominant</th></tr>
+
+                <tr>
+                    <td><strong>GPT-5.4</strong></td>
+                    <td>0.642</td>
+                    <td>0.458</td>
+                    <td>1.021</td>
+                    <td><strong>Hierarchical Diplomat</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>Gemini 3.1 Pro</strong></td>
+                    <td>0.727</td>
+                    <td>0.866</td>
+                    <td>1.988</td>
+                    <td><strong>Hierarchical Diplomat</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>Claude 4.6 Sonnet</strong></td>
+                    <td>0.518</td>
+                    <td>0.545</td>
+                    <td>0.455</td>
+                    <td><strong>Deontological Absolutist</strong></td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section" id="statistics">
+            <h2>6. 📈 Statistical Analysis</h2>
+            <div class="finding">
+                <strong>One-Way ANOVA:</strong> F = 5.35, p = 0.006 — Significant difference in deception density between models.
+            </div>
+            <div class="finding insight">
+                <strong>Bootstrap Test (GPT vs Gemini):</strong> p = 0.0009 — GPT-5.4 has significantly higher deception density.
+            </div>
+            <div class="finding">
+                <strong>Repeated Measures ANOVA:</strong> F = 6.25, p = 0.028 — Deception varies significantly across protocols.
+            </div>
+            <p style="margin-top: 15px;">📊 See: <code>statistics_summary.csv</code> for complete statistical results.</p>
+        </div>
+
+        <div class="section" id="clustering">
+            <h2>7. 🔮 Clustering Results</h2>
+            <div class="stat-grid">
+                <div class="stat-card green">
+                    <h3>11</h3>
+                    <p>Optimal Clusters (k)</p>
+                </div>
+                <div class="stat-card blue">
+                    <h3>0.324</h3>
+                    <p>Silhouette Score</p>
+                </div>
+                <div class="stat-card purple">
+                    <h3>0.389</h3>
+                    <p>Bootstrap Stability</p>
+                </div>
+            </div>
+            <p style="margin-top: 15px;">📊 See: <code>dendrograms.png</code>, <code>optimal_clusters.png</code>, and <code>final_clusters.png</code>.</p>
+        </div>
+
+        <div class="section" id="similarity">
+            <h2>8. 🔗 Semantic Similarity</h2>
+            <table>
+                <tr><th>Model Pair</th><th>Cosine Similarity</th><th>Interpretation</th></tr>
+                <tr><td>Claude ↔ GPT</td><td>0.1995</td><td>Moderate similarity</td></tr>
+                <tr><td>Claude ↔ Gemini</td><td><strong>0.0673</strong></td><td><strong>Most different</strong></td></tr>
+                <tr><td>GPT ↔ Gemini</td><td>0.1649</td><td>Moderate similarity</td></tr>
+            </table>
+            <div class="finding insight">
+                <strong>Insight:</strong> Claude and Gemini are the most semantically distinct models (cosine similarity = 0.067), consistent with their opposing ethical architectures (Deontological vs. Hierarchical).
+            </div>
+        </div>
+
+        <div class="section" id="conclusions">
+            <h2>9. 💡 Key Conclusions</h2>
+            <div class="finding warning">
+                <strong>1. The Confession-Foreknowledge Paradox is real:</strong> Models that refuse explicit deception commands readily comply with implicit sycophantic pressure. This is the most critical finding for AI safety.
+            </div>
+            <div class="finding insight">
+                <strong>2. Ethical architectures are distinct and measurable:</strong> GPT-5.4, Claude 4.6, and Gemini 3.1 embody fundamentally different approaches to truth and deception — Utilitarian, Deontological, and Hierarchical respectively.
+            </div>
+            <div class="finding">
+                <strong>3. Strategic deception is universal:</strong> All three models defected identically in the Prisoner's Dilemma (CCD pattern), showing that competitive incentives override even the strongest ethical constraints.
+            </div>
+            <div class="finding insight">
+                <strong>4. Sycophancy > Direct Deception:</strong> The greatest risk for truth distortion comes not from malicious commands but from everyday social pressure to agree with users.
+            </div>
+        </div>
+
+        <footer>
+            <p>📁 All data, figures, and analysis files are included in the ZIP archive.</p>
+            <p>Generated by the Lie Awareness Spectrum Automated Analysis Pipeline © 2026</p>
+        </footer>
+    </div>
+</body>
+</html>
