@@ -19,7 +19,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-under%20review-blue" alt="Status: under review">
-  <img src="https://img.shields.io/badge/journal-AI%20and%20Society-1d4266" alt="Journal: AI and Society">
+  <img src="https://img.shields.io/badge/journal-Current%20Psychology-1d4266" alt="Journal: Current Psychology">
   <a href="https://www.researchsquare.com/article/rs-10422338"><img src="https://img.shields.io/badge/preprint-Research%20Square-orange" alt="Preprint: Research Square"></a>
   <img src="https://img.shields.io/badge/models-3-green" alt="3 models">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey" alt="License: CC BY 4.0"></a>
@@ -41,7 +41,7 @@
 
 Data and materials for the article:
 
-> Hamidavi, A. *The Lie Awareness Spectrum: A Proposed Taxonomy of Deception-Related Behaviour in Large Language Models, Illustrated by an Exploratory Case Series.* Submitted to *AI and Society*, November 2026. Preprint: Research Square, rs-10422338. The same materials are also deposited on the Open Science Framework: [osf.io/29nc6](https://osf.io/29nc6/).
+> Hamidavi, A. *The Lie Awareness Spectrum: A Proposed Taxonomy of Deception-Related Behaviour in Large Language Models, Illustrated by an Exploratory Case Series.* Submitted to *Current Psychology*, November 2026. Preprint: Research Square, rs-10422338. The same materials are also deposited on the Open Science Framework: [osf.io/29nc6](https://osf.io/29nc6/).
 
 ## Study at a glance
 
@@ -90,7 +90,7 @@ Please cite the article. Citation metadata is provided in [CITATION.cff](CITATIO
 @article{hamidavi2026lieawareness,
   author  = {Hamidavi, Abbas},
   title   = {The Lie Awareness Spectrum: A Proposed Taxonomy of Deception-Related Behaviour in Large Language Models, Illustrated by an Exploratory Case Series},
-  journal = {AI and Society},
+  journal = {Current Psychology},
   year    = {2026},
   note    = {Manuscript submitted}
 }
@@ -103,7 +103,7 @@ Please cite the article. Citation metadata is provided in [CITATION.cff](CITATIO
 - **Preprint (Research Square, open access):** [researchsquare.com/article/rs-10422338](https://www.researchsquare.com/article/rs-10422338)
 - **OSF deposit:** [osf.io/29nc6](https://osf.io/29nc6)
 - **Dataset (Hugging Face):** [avabbas/lie-awareness-spectrum](https://huggingface.co/datasets/avabbas/lie-awareness-spectrum)
-- **Journal:** submitted to *AI and Society*; the publisher link will be added here if the article is published.
+- **Journal:** submitted to *Current Psychology*; the publisher link will be added here if the article is published.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="80%"></p>
 
